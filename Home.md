@@ -16,4 +16,4 @@
 
 9.[Тестирование]()
 
-10.[Выводы]()
+10.[Выводы](https://github.com/Sergei-Smirnov-95/Taxi/wiki/%D0%92%D1%8B%D0%B2%D0%BE%D0%B4%D1%8B)
